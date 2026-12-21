@@ -1,21 +1,23 @@
 # Nikki's Pink Y2K Closet
 
-Static closet catalog ready to serve on GitHub Pages at:
+Pink Y2K interactive closet for Nikki.
 
-https://nikkipika.github.io/Nikki-s-closet-2027JAN/
+Live site: https://nikkipika.github.io/Nikki-s-closet-2027JAN/
 
 ## What's in this repo
+
+This repository is a static site at the repo root:
 
 - `index.html`, `styles.css`, `app.js`, `music.js`, `effects.js`, `sw.js`
 - `catalog.json` and `photos/` (1,497 item photos)
 - `manifest.json`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `favicon.ico`
-- `.nojekyll` so GitHub Pages serves every static file without Jekyll processing
+- `.nojekyll` so GitHub Pages serves every static file as-is, including files and folders whose names start with `_`
 
 All app assets use relative paths (`./...`) so the site works under `/Nikki-s-closet-2027JAN/`.
 
 ## GitHub Pages
 
-Either deploy method works:
+GitHub Pages can serve it in either of these ways:
 
 1. **GitHub Actions** — `.github/workflows/pages.yml` deploys the repo root on push to `main`. In the repository settings, set Pages source to **GitHub Actions**.
-2. **Deploy from a branch** — set Pages to deploy from `main` and `/ (root)`.
+2. **Deploy from a branch** — Settings → Pages → Deploy from `main` / `/ (root)`.
