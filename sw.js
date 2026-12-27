@@ -1,4 +1,4 @@
-const CACHE = "nikkis-closet-v4";
+const CACHE = "nikkis-closet-v5";
 const SHELL = [
   "./",
   "./index.html",
